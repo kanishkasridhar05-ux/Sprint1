@@ -211,6 +211,11 @@ footer {
     .menu-icon {
         display: block;
     }
+    #themeToggle {
+    position: absolute;
+    left: 50%;
+    transform: translateX(50%);
+    }
 
     
 
