@@ -187,7 +187,9 @@ footer {
 
 /* Responsive Design */
 @media screen and (max-width: 768px) {
-
+    .pdn{
+        display:none;
+    }
     .navbar {
         display: flex;
         justify-content: space-between;
